@@ -1,11 +1,11 @@
-# Streaming Studio 0.3.2
+# Streaming Studio 0.3.3
 
 **Windows 10 and 11 · x64 · Preview 1**
 
-### Updates
+Use **Settings → Updates → Check for updates**. Select **Download update**, then **Install and restart** when streaming, recording and virtual camera output are off. No sign-in is needed. Windows may ask you to confirm this unsigned preview.
 
-Go to **Settings → Updates**. Studio can check on startup or whenever you choose **Check for updates**. When a newer version is available, use **Download update** and then **Install and restart**. Stop recording, streaming and virtual camera output first. No account or extra software is required to check this channel.
+### Camera startup
 
-This preview adds the built-in updater and the camera startup changes. Camera retries preserve the selected dimensions and nominal frame rate. The preview installer is unsigned and Windows may ask for confirmation.
+Select the webcam and choose **Start camera** with resolution and capture on **Auto**. Studio tries native formats and can use a shared stream or the driver's default. If none start, it tries the next-largest resolution offered by the camera. The panel shows the actual mode. Selecting an explicit resolution keeps it fixed.
 
-This repository contains only Windows installers and release metadata.
+This repository contains Windows installers and release information only.
