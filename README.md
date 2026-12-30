@@ -1,15 +1,19 @@
-# Streaming Studio 0.3.4
+# Streaming Studio 0.3.5
 
 **Windows 10 and 11 · x64 · Preview 1**
 
-Use **Settings → Updates → Check for updates**. Select **Download update**, then **Install and restart** when streaming, recording and virtual camera output are off. No sign-in is needed. Windows may ask you to confirm this unsigned preview.
+Go to **Settings → Updates → Check for updates**. With streaming, recording and virtual camera output off, choose **Download update → Install and restart**. No sign-in is needed. Windows may ask you to confirm this unsigned preview.
 
-### Camera performance
+### Floating windows
 
-Studio can compare CPU and GPU spot correction at your selected resolution. Full-frame correction remains the default.
+Self-view and Chat now fill the window. Hover at the top to reveal the controls. Drag the grip to move the window and drag an edge or corner to resize it. Restore a minimized monitor from **Studio → Private monitors**, or press **Ctrl + Shift + F7** for Chat and **Ctrl + Shift + F8** for Self-view when shortcuts are enabled.
 
-Try **Camera → Spot correction → Track spots** for scenes with a steady background. This optional CPU mode checks for movement on every frame and refreshes the whole image at least once a second while frames arrive. If you move a lot or notice missed spots, switch it off.
+Click-through keeps the controls hidden. Turn it off in **Settings → Monitors** to move or resize a window.
 
-Use **Settings → Performance → Test uncapped FPS** to compare processing speeds on your PC. The test uses generated frames and leaves your camera settings unchanged.
+### Stubble
+
+In the live Camera scene, turn on **Stubble** and drag the oval over the area you want to soften. Adjust width, height and strength, then choose **Done**. **Position** lets you move the oval again. The guide stays in the editor. The selected area stays fixed when you move.
+
+This optional effect softens short dark hairs and works independently of spot correction. It leaves broad shadows and thick hair largely unchanged.
 
 This repository contains Windows installers and release information only.
