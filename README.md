@@ -1,7 +1,11 @@
-# Streaming Studio for Windows
+# Streaming Studio 0.3.2
 
-This repository distributes Windows x64 preview installers and update metadata.
+**Windows 10 and 11 · x64 · Preview 1**
 
-For an existing installation with the built-in updater, use **Settings → Updates → Check for updates**. Download the update, then choose **Install and restart** when your outputs are off. Windows may ask you to confirm the preview publisher.
+### Updates
 
-Studio never asks for a GitHub token to check this channel.
+Go to **Settings → Updates**. Studio can check on startup or whenever you choose **Check for updates**. When a newer version is available, use **Download update** and then **Install and restart**. Stop recording, streaming and virtual camera output first. No account or extra software is required to check this channel.
+
+This preview adds the built-in updater and the camera startup changes. Camera retries preserve the selected dimensions and nominal frame rate. The preview installer is unsigned and Windows may ask for confirmation.
+
+This repository contains only Windows installers and release metadata.
