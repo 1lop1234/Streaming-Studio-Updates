@@ -1,1 +1,1 @@
-e93b7ea247a7ba49187d5dbfc36cc05f1fe511d6910f992092329f79248fa485  Streaming-Studio-Setup-0.3.5.exe
+c4119db59bb710adbe9796ad10b0a6e846605c03dda1bc03831b62d180af8076  Streaming-Studio-Setup-0.3.7.exe
