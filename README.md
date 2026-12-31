@@ -1,19 +1,19 @@
-# Streaming Studio 0.3.5
+# Streaming Studio 0.3.7
 
 **Windows 10 and 11 · x64 · Preview 1**
 
-Go to **Settings → Updates → Check for updates**. With streaming, recording and virtual camera output off, choose **Download update → Install and restart**. No sign-in is needed. Windows may ask you to confirm this unsigned preview.
+Stop streaming, recording and virtual camera output. Go to **Settings → Updates → Check for updates**, then choose **Download update → Install and restart**. Windows may ask you to confirm this unsigned preview.
 
-### Floating windows
+### Check your microphone
 
-Self-view and Chat now fill the window. Hover at the top to reveal the controls. Drag the grip to move the window and drag an edge or corner to resize it. Restore a minimized monitor from **Studio → Private monitors**, or press **Ctrl + Shift + F7** for Chat and **Ctrl + Shift + F8** for Self-view when shortcuts are enabled.
+Studio now starts with the microphone off until you select one in **Settings → Audio**. Pick your headset or microphone by name. If it disconnects, Studio leaves that input silent. Check the input in Discord’s **Voice & Video** settings separately.
 
-Click-through keeps the controls hidden. Turn it off in **Settings → Monitors** to move or resize a window.
+### Share sound with Discord
 
-### Stubble
+OBS Virtual Camera carries video only. For a video with sound, share just the player window in Discord and leave Studio’s Discord audio off.
 
-In the live Camera scene, turn on **Stubble** and drag the oval over the area you want to soften. Adjust width, height and strength, then choose **Done**. **Position** lets you move the oval again. The guide stays in the editor. The selected area stays fixed when you move.
+To mix selected audio alongside the virtual camera, use an installed VB-CABLE or VoiceMeeter device. Start listening in **Per app** mode and start the virtual camera. Open **Settings → Audio → Discord audio**, choose the cable’s playback end, select your sources and start the feed. Set Discord’s input to the corresponding recording end. Use headphones for playback and avoid sharing the same sound twice.
 
-This optional effect softens short dark hairs and works independently of spot correction. It leaves broad shadows and thick hair largely unchanged.
+The call has independent levels and a stop button. Stream mutes do not mute the call. Studio blocks recognized Discord channels, desktop capture and replay from the call feed. Use a separate player if you take calls in a browser, since tabs can share an audio channel. Stopping the virtual camera also stops the call feed.
 
 This repository contains Windows installers and release information only.
