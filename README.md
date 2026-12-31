@@ -1,19 +1,17 @@
-# Streaming Studio 0.3.7
+# Streaming Studio 0.3.8
 
 **Windows 10 and 11 · x64 · Preview 1**
 
-Stop streaming, recording and virtual camera output. Go to **Settings → Updates → Check for updates**, then choose **Download update → Install and restart**. Windows may ask you to confirm this unsigned preview.
+Stop streaming, recording and virtual camera output. Open **Settings → Updates → Check for updates**, then select **Download update → Install and restart**. Windows may ask you to confirm this unsigned preview.
 
-### Check your microphone
+### Try a private broadcast
 
-Studio now starts with the microphone off until you select one in **Settings → Audio**. Pick your headset or microphone by name. If it disconnects, Studio leaves that input silent. Check the input in Discord’s **Voice & Video** settings separately.
+Start your camera or choose a scene, then start listening in **Audio**. Open **Output**. If you need FFmpeg, select **Set up FFmpeg** for a one-time 119 MB download. Choose **Test broadcast** to encode and decode eight seconds locally. The test sends nothing to a platform and creates no recording.
 
-### Share sound with Discord
+### Stream to multiple destinations
 
-OBS Virtual Camera carries video only. For a video with sound, share just the player window in Discord and leave Studio’s Discord audio off.
+Choose Joystick.TV, Twitch, TikTok LIVE with an issued key, or a custom RTMP(S) server. **Customize output** lets you choose the scene, chat, overlays, audio sources, resolution and bitrate for each destination. Saved connections and custom routes are encrypted for your Windows account and reopen disabled. Prefer RTMPS where available. Twitch auto-ingest uses unencrypted RTMP.
 
-To mix selected audio alongside the virtual camera, use an installed VB-CABLE or VoiceMeeter device. Start listening in **Per app** mode and start the virtual camera. Open **Settings → Audio → Discord audio**, choose the cable’s playback end, select your sources and start the feed. Set Discord’s input to the corresponding recording end. Use headphones for playback and avoid sharing the same sound twice.
-
-The call has independent levels and a stop button. Stream mutes do not mute the call. Studio blocks recognized Discord channels, desktop capture and replay from the call feed. Use a separate player if you take calls in a browser, since tabs can share an audio channel. Stopping the virtual camera also stops the call feed.
+Matching outputs share an encoder. Each stream uses its own upload bandwidth. You can start and stop individual destinations, monitor their status and let dropped connections retry. Optional adaptive bitrate briefly reconnects a stream when its rate changes. Check your platform dashboards to confirm delivery.
 
 This repository contains Windows installers and release information only.
