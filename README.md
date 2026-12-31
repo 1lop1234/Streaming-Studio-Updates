@@ -1,17 +1,15 @@
-# Streaming Studio 0.3.8
+# Streaming Studio 0.3.9
 
 **Windows 10 and 11 · x64 · Preview 1**
 
 Stop streaming, recording and virtual camera output. Open **Settings → Updates → Check for updates**, then select **Download update → Install and restart**. Windows may ask you to confirm this unsigned preview.
 
-### Try a private broadcast
+### Face effects
 
-Start your camera or choose a scene, then start listening in **Audio**. Open **Output**. If you need FFmpeg, select **Set up FFmpeg** for a one-time 119 MB download. Choose **Test broadcast** to encode and decode eight seconds locally. The test sends nothing to a platform and creates no recording.
+Open **Studio → Camera → Face effects**. Stubble correction follows your face as you move. Adjust **Hairs** and **Shadow** separately, then open **Coverage** for upper lip, jaw, chin and neck controls.
 
-### Stream to multiple destinations
+**Skin**, **Proportions**, **Sculpt** and **Lighting** give you individual adjustments. Reshaping stays inside the tracked outline to help keep the background still. If tracking drops out, face correction pauses. **Show face map** displays a guide in Studio’s Camera preview only.
 
-Choose Joystick.TV, Twitch, TikTok LIVE with an issued key, or a custom RTMP(S) server. **Customize output** lets you choose the scene, chat, overlays, audio sources, resolution and bitrate for each destination. Saved connections and custom routes are encrypted for your Windows account and reopen disabled. Prefer RTMPS where available. Twitch auto-ingest uses unencrypted RTMP.
-
-Matching outputs share an encoder. Each stream uses its own upload bandwidth. You can start and stop individual destinations, monitor their status and let dropped connections retry. Optional adaptive bitrate briefly reconnects a stream when its rate changes. Check your platform dashboards to confirm delivery.
+Both modes check the foreground on every frame. **Detailed skin mask** also identifies skin, hair, clothing and accessories. It uses more CPU and switches on automatically for neck correction. The required models are included and run locally.
 
 This repository contains Windows installers and release information only.
